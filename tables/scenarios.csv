@@ -1,0 +1,7 @@
+scenario,estimated_night_orders,store_cost,total_contribution,margin_per_order,assumption
+Current: free delivery for half,29343.0,2060800.0,-631513.4295999999,-21.521774515216578,Observed since launch
+Paid delivery for all,27305.425318151374,2060800.0,-368265.52538513066,-13.486899438271145,All users behave like control group
+Free delivery for all,31361.64565361646,2060800.0,-892315.7660252156,-28.452453544073457,All users behave like free group
+3 night stores per city,29343.0,1545600.0,-116313.42959999992,-3.9639242613229655,Upper bound: 100% orders retained
+2 night stores per city,29343.0,1030400.0,398886.5704000001,13.593925992570632,Upper bound: 100% orders retained
+Pause Hyderabad night delivery,24282.0,1545600.0,-367617.2552,-15.139496548883947,Remove Hyderabad night orders and its 4 store costs

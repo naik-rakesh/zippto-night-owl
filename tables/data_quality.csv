@@ -1,0 +1,12 @@
+issue,rows_affected,fix_or_check
+Duplicate order_id rows,3702,"Removed duplicates by order_id, not full row. Full-row dedupe finds only 1,133 because city spelling and timestamp format differ."
+UTC timestamps,102224,Converted legacy_pos rows from UTC to Asia/Kolkata. App rows kept as IST.
+City spelling variants,102359,"Trimmed, lower-cased and mapped 13 variants to Bengaluru, Mumbai, Gurugram, Hyderabad."
+Test orders after dedupe,900,Removed is_test orders. They have GMV 1 and test customer pattern.
+Refund rows,10005,"Stripped -R suffix and joined refund GMV back to original delivered order. Refund timestamp is about 6 hours later, so refund time was not used for night/day."
+Cancelled orders after cleaning,8661,"Excluded from delivered analysis, counted separately."
+Missing promo_code,280899,"Kept missing. Missing promo means no promo used, so mode filling would create fake promos."
+Missing delivered_minutes,18921,Kept missing. Missing values are in cancelled/refunded rows; delivered rows have 0 missing.
+Night orders before launch after IST fix,0,Validation check passed.
+Delivered orders 04:00 to 06:00 after IST fix,0,Validation check passed.
+Store city mismatch after city fix,0,Validation check passed against stores.csv.
