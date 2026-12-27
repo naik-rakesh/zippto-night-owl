@@ -19,9 +19,9 @@ Do not scale midnight to 4 AM delivery in its current form. Night delivery adds 
 
 ## Links to add before submission
 
-- GitHub repo: ADD_PUBLIC_GITHUB_LINK_HERE
-- Streamlit dashboard: ADD_STREAMLIT_CLOUD_LINK_HERE
-- Public report: ADD_PUBLIC_REPORT_LINK_HERE
+- GitHub repo: https://github.com/naik-rakesh/zippto-night-owl
+- Streamlit dashboard: https://zippto-night-owl-rakesh-naik.streamlit.app/
+- Public report: https://drive.google.com/file/d/1SvMK_sO0ejnVv7-bX_jhugDIvM8cxA1R/view?usp=sharing
 
 These three links must be created from your own accounts. The code and documents in this project are ready to upload and deploy.
 
